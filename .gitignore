@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Secrets and local config
+.env
+
+# IDE
+.vscode/
+.idea/
+*.cursor/
+.cursorignore
+
+# Logs and temp files
+*.log
+*.tmp
+tmp/
+*.swp
